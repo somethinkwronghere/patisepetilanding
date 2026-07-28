@@ -1,2 +1,0 @@
-# patisepetilanding
-patisepetilanding page
